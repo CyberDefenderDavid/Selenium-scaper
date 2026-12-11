@@ -1,5 +1,56 @@
 [
   {
+    "date": "Thu, 10 Dec 2026",
+    "draw_number": "4242",
+    "winning_numbers": [
+      "16",
+      "19",
+      "28",
+      "30",
+      "38",
+      "39"
+    ],
+    "additional_number": "18",
+    "jackpot": "$2,983,561",
+    "group_prizes": [
+      {
+        "group": "Group 1",
+        "amount": "$2,983,561",
+        "shares": "1"
+      },
+      {
+        "group": "Group 2",
+        "amount": "$51,535",
+        "shares": "7"
+      },
+      {
+        "group": "Group 3",
+        "amount": "$1,320",
+        "shares": "188"
+      },
+      {
+        "group": "Group 4",
+        "amount": "$243",
+        "shares": "557"
+      },
+      {
+        "group": "Group 5",
+        "amount": "$50",
+        "shares": "7,549"
+      },
+      {
+        "group": "Group 6",
+        "amount": "$25",
+        "shares": "11,959"
+      },
+      {
+        "group": "Group 7",
+        "amount": "$10",
+        "shares": "134,230"
+      }
+    ]
+  },
+  {
     "date": "Mon, 07 Dec 2026",
     "draw_number": "4241",
     "winning_numbers": [
